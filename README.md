@@ -342,6 +342,7 @@ Happy Coding! 🚀
 | [0229-majority-element-ii](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/0283-move-zeroes) |
+| [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0455-assign-cookies](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/0455-assign-cookies) |
 | [0485-max-consecutive-ones](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/0485-max-consecutive-ones) |
 | [0503-next-greater-element-ii](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/0503-next-greater-element-ii) |
@@ -457,6 +458,7 @@ Happy Coding! 🚀
 | [0215-kth-largest-element-in-an-array](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/0215-kth-largest-element-in-an-array) |
 | [0229-majority-element-ii](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/0268-missing-number) |
+| [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0389-find-the-difference](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/0389-find-the-difference) |
 | [0455-assign-cookies](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/0455-assign-cookies) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -526,6 +528,7 @@ Happy Coding! 🚀
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0268-missing-number](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/0268-missing-number) |
+| [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2540-minimum-common-value](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/2540-minimum-common-value) |
@@ -584,6 +587,7 @@ Happy Coding! 🚀
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/0215-kth-largest-element-in-an-array) |
+| [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 ## Quickselect
 |  |
 | ------- |
@@ -775,4 +779,8 @@ Happy Coding! 🚀
 |  |
 | ------- |
 | [3364-minimum-positive-sum-subarray](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/3364-minimum-positive-sum-subarray) |
+## Matrix
+|  |
+| ------- |
+| [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 <!---LeetCode Topics End-->
