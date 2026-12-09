@@ -16,12 +16,10 @@ public:
         {
             int x = reverse(nums[i]);
             s.insert(x);
+            s.insert(nums[i]);
             
         }
-        for(int i = 0; i< nums.size();i++)
-        {
-            s.insert(nums[i]);
-        }
+       
         return s.size();
     }
 };
