@@ -409,6 +409,7 @@ Happy Coding! 🚀
 | [0268-missing-number](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/0268-missing-number) |
 | [0292-nim-game](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/0292-nim-game) |
 | [0441-arranging-coins](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/0441-arranging-coins) |
+| [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1486-xor-operation-in-an-array](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/1486-xor-operation-in-an-array) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/1523-count-odd-numbers-in-an-interval-range) |
