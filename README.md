@@ -355,6 +355,7 @@ Happy Coding! 🚀
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1437-check-if-all-1s-are-at-least-length-k-places-away](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/1437-check-if-all-1s-are-at-least-length-k-places-away) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
+| [1672-richest-customer-wealth](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/1672-richest-customer-wealth) |
 | [1848-minimum-distance-to-the-target-element](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/1848-minimum-distance-to-the-target-element) |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/1944-number-of-visible-people-in-a-queue) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -815,6 +816,7 @@ Happy Coding! 🚀
 |  |
 | ------- |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
+| [1672-richest-customer-wealth](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/1672-richest-customer-wealth) |
 ## Bucket Sort
 |  |
 | ------- |
