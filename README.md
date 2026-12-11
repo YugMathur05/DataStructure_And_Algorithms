@@ -410,6 +410,7 @@ Happy Coding! 🚀
 | [0292-nim-game](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/0292-nim-game) |
 | [0441-arranging-coins](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/0441-arranging-coins) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
+| [1486-xor-operation-in-an-array](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/1486-xor-operation-in-an-array) |
 | [2169-count-operations-to-obtain-zero](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/2169-count-operations-to-obtain-zero) |
 | [2235-add-two-integers](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/2235-add-two-integers) |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
@@ -425,6 +426,7 @@ Happy Coding! 🚀
 | [0268-missing-number](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/0268-missing-number) |
 | [0389-find-the-difference](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/0389-find-the-difference) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
+| [1486-xor-operation-in-an-array](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/1486-xor-operation-in-an-array) |
 | [2206-divide-array-into-equal-pairs](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/2206-divide-array-into-equal-pairs) |
 ## Hash Table
 |  |
