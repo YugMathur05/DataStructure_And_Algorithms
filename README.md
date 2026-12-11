@@ -411,6 +411,7 @@ Happy Coding! 🚀
 | [0441-arranging-coins](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/0441-arranging-coins) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1486-xor-operation-in-an-array](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/1486-xor-operation-in-an-array) |
+| [1523-count-odd-numbers-in-an-interval-range](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [2169-count-operations-to-obtain-zero](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/2169-count-operations-to-obtain-zero) |
 | [2235-add-two-integers](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/2235-add-two-integers) |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
