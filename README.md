@@ -406,6 +406,7 @@ Happy Coding! 🚀
 | [0263-ugly-number](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/0268-missing-number) |
 | [0292-nim-game](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/0292-nim-game) |
+| [0441-arranging-coins](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/0441-arranging-coins) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [2169-count-operations-to-obtain-zero](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/2169-count-operations-to-obtain-zero) |
 | [2235-add-two-integers](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/2235-add-two-integers) |
@@ -543,6 +544,7 @@ Happy Coding! 🚀
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0268-missing-number](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/0268-missing-number) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
+| [0441-arranging-coins](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/0441-arranging-coins) |
 | [0658-find-k-closest-elements](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/0658-find-k-closest-elements) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/2089-find-target-indices-after-sorting-array) |
