@@ -702,6 +702,7 @@ Happy Coding! 🚀
 | [0450-delete-node-in-a-bst](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/0450-delete-node-in-a-bst) |
 | [0543-diameter-of-binary-tree](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/0543-diameter-of-binary-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/0700-search-in-a-binary-search-tree) |
+| [0783-minimum-distance-between-bst-nodes](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0965-univalued-binary-tree](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/0965-univalued-binary-tree) |
 | [1038-binary-search-tree-to-greater-sum-tree](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/1038-binary-search-tree-to-greater-sum-tree) |
 ## Depth-First Search
@@ -727,6 +728,7 @@ Happy Coding! 🚀
 | [0404-sum-of-left-leaves](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/0404-sum-of-left-leaves) |
 | [0437-path-sum-iii](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/0437-path-sum-iii) |
 | [0543-diameter-of-binary-tree](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/0543-diameter-of-binary-tree) |
+| [0783-minimum-distance-between-bst-nodes](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0965-univalued-binary-tree](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/0965-univalued-binary-tree) |
 | [1038-binary-search-tree-to-greater-sum-tree](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/1038-binary-search-tree-to-greater-sum-tree) |
 ## Breadth-First Search
@@ -743,6 +745,7 @@ Happy Coding! 🚀
 | [0199-binary-tree-right-side-view](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/0199-binary-tree-right-side-view) |
 | [0226-invert-binary-tree](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/0226-invert-binary-tree) |
 | [0404-sum-of-left-leaves](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/0404-sum-of-left-leaves) |
+| [0783-minimum-distance-between-bst-nodes](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0965-univalued-binary-tree](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/0965-univalued-binary-tree) |
 ## Binary Tree
 |  |
@@ -773,6 +776,7 @@ Happy Coding! 🚀
 | [0450-delete-node-in-a-bst](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/0450-delete-node-in-a-bst) |
 | [0543-diameter-of-binary-tree](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/0543-diameter-of-binary-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/0700-search-in-a-binary-search-tree) |
+| [0783-minimum-distance-between-bst-nodes](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0965-univalued-binary-tree](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/0965-univalued-binary-tree) |
 | [1038-binary-search-tree-to-greater-sum-tree](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/1038-binary-search-tree-to-greater-sum-tree) |
 ## DP on Trees
@@ -794,6 +798,7 @@ Happy Coding! 🚀
 | [0230-kth-smallest-element-in-a-bst](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0450-delete-node-in-a-bst](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/0450-delete-node-in-a-bst) |
 | [0700-search-in-a-binary-search-tree](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/0700-search-in-a-binary-search-tree) |
+| [0783-minimum-distance-between-bst-nodes](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [1038-binary-search-tree-to-greater-sum-tree](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/1038-binary-search-tree-to-greater-sum-tree) |
 ## Sliding Window
 |  |
