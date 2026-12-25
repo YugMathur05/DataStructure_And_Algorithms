@@ -351,6 +351,7 @@ Happy Coding! 🚀
 | [0658-find-k-closest-elements](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/0658-find-k-closest-elements) |
 | [0682-baseball-game](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/0682-baseball-game) |
 | [0724-find-pivot-index](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/0724-find-pivot-index) |
+| [0860-lemonade-change](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/0860-lemonade-change) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1437-check-if-all-1s-are-at-least-length-k-places-away](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/1437-check-if-all-1s-are-at-least-length-k-places-away) |
@@ -460,6 +461,7 @@ Happy Coding! 🚀
 | ------- |
 | [0402-remove-k-digits](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/0402-remove-k-digits) |
 | [0455-assign-cookies](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/0455-assign-cookies) |
+| [0860-lemonade-change](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/0860-lemonade-change) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/2410-maximum-matching-of-players-with-trainers) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/3727-maximum-alternating-sum-of-squares) |
