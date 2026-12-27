@@ -421,6 +421,7 @@ Happy Coding! 🚀
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3870-count-commas-in-range](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/3870-count-commas-in-range) |
 | [3875-construct-uniform-parity-array-i](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/3875-construct-uniform-parity-array-i) |
+| [3894-traffic-signal-color](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/3894-traffic-signal-color) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -510,6 +511,7 @@ Happy Coding! 🚀
 | [3498-reverse-degree-of-a-string](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/3498-reverse-degree-of-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/3894-traffic-signal-color) |
 ## Bubble Sort
 |  |
 | ------- |
@@ -569,6 +571,7 @@ Happy Coding! 🚀
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3498-reverse-degree-of-a-string](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/3498-reverse-degree-of-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3894-traffic-signal-color](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/3894-traffic-signal-color) |
 ## Stack
 |  |
 | ------- |
