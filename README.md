@@ -445,6 +445,7 @@ Happy Coding! 🚀
 | [0347-top-k-frequent-elements](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/0347-top-k-frequent-elements) |
 | [0389-find-the-difference](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/0389-find-the-difference) |
 | [0560-subarray-sum-equals-k](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/0560-subarray-sum-equals-k) |
+| [1796-second-largest-digit-in-a-string](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/1796-second-largest-digit-in-a-string) |
 | [2206-divide-array-into-equal-pairs](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/2206-divide-array-into-equal-pairs) |
 | [2283-check-if-number-has-equal-digit-count-and-digit-value](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/2283-check-if-number-has-equal-digit-count-and-digit-value) |
 | [2418-sort-the-people](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/2418-sort-the-people) |
@@ -506,6 +507,7 @@ Happy Coding! 🚀
 | [0402-remove-k-digits](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/0402-remove-k-digits) |
 | [0796-rotate-string](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/0796-rotate-string) |
 | [0925-long-pressed-name](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/0925-long-pressed-name) |
+| [1796-second-largest-digit-in-a-string](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/1796-second-largest-digit-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/1844-replace-all-digits-with-characters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2283-check-if-number-has-equal-digit-count-and-digit-value](https://github.com/YugMathur05/DataStructure_And_Algorithms/tree/master/2283-check-if-number-has-equal-digit-count-and-digit-value) |
